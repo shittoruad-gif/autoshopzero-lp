@@ -189,6 +189,13 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:22px 16px}
 .j-cars{grid-template-columns:repeat(4,1fr)!important}
 @media (max-width:760px){.j-cars{grid-template-columns:1fr 1fr!important}}
 @media (max-width:400px){.j-cars{grid-template-columns:1fr!important}}
+.j-terms{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:720px;margin:12px auto 0}
+.j-terms div{background:#fff;border:2px solid var(--accent);border-radius:14px;padding:12px 8px;text-align:center}
+.j-terms b{font-family:var(--font-head);font-size:20px;color:var(--accent-dark)}
+.j-terms p{font-size:13px;font-weight:700;line-height:1.6}
+.j-manga{max-width:640px;margin:26px auto 0}
+.j-manga img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+@media (max-width:400px){.j-terms p{font-size:12px}.j-terms b{font-size:17px}}
 .j-merits small,.j-card small{font-size:12px;color:var(--muted)}
 @media (max-width:400px){.j-plus ul{grid-template-columns:1fr}}
 @media (max-width:760px){
@@ -264,8 +271,14 @@ gtag('config', 'G-V3ES329JR0');
   <div class="wrap">
     <h2><small>J PLAN</small><span class="nw">Jプランの</span><span class="nw">マイカーリース</span></h2>
     <p class="lead">月々1万円台から新車に乗れる、維持費コミコミのカーリースです。国産のすべての新車を取り扱っています。</p>
-    <div class="j-years"><span>契約期間は</span><b>7年</b><b>9年</b><b>11年</b><span>から選べます</span></div>
+    <h3 class="j-cars-h"><span class="nw">契約期間は、</span><span class="nw">7年・9年・11年から</span><span class="nw">選べます</span></h3>
+    <div class="j-terms">
+      <div><b>7年契約</b><p>5年で解約OK</p><p>走行距離の上限<br><span class="nw">12万km</span></p></div>
+      <div><b>9年契約</b><p>7年で解約OK</p><p>走行距離の上限<br><span class="nw">16万8千km</span></p></div>
+      <div><b>11年契約</b><p>9年で解約OK</p><p>走行距離の上限<br><span class="nw">21万6千km</span></p></div>
+    </div>
     <p class="j-note">契約期間満了の2年前から解約フリー（解約金0円）。満了まで乗り続けると、車がもらえます。</p>
+    <figure class="j-manga"><img src="img/jplan-manga.jpg" width="1055" height="1491" loading="lazy" alt="漫画：Jプランってどんなサービス？ 月々1万円台から新車に乗れるカーリース。頭金0円・ボーナス払い0円、車検・税金・メンテナンス付き、中途解約OK・解約金0円。契約期間は7年・9年・11年。契約満了まで乗れば車がもらえる。途中で乗り換えるときは、傷・へこみなどのマイナス査定22万円までリース会社が保証。"></figure>
     <div class="j-main">
       <small>いちばんのポイント</small>
       <h3>乗り換えのときは<br><em>22万円</em>まで保証</h3>
